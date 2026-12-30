@@ -148,19 +148,28 @@ I'm **Kirubakaran S**, an Electronics and Communication Engineering undergraduat
 </p>
 
 
-## Hi there 👋
+---
+<h2 align="center">🧠 AI Engineering Specialisations</h2>
 
-<!--
-**kirubakaran1444/kirubakaran1444** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table align="center">
+<tr>
+<td align="center" width="50%">
+  <h3>🤖 Agentic AI</h3>
+  Multi-Agent Systems · CrewAI · AutoGen · MCP
+</td>
+<td align="center" width="50%">
+  <h3>🔍 RAG & LLM Engineering</h3>
+  Retrieval-Augmented Generation · Embeddings · Vector Databases
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <h3>⚙️ AI Automation</h3>
+  n8n · API Integration · Webhooks · RPA
+</td>
+<td align="center" width="50%">
+  <h3>🚀 LLM Deployment</h3>
+  FastAPI · Docker · Model Inference · API Serving
+</td>
+</tr>
+</table>
