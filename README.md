@@ -217,6 +217,165 @@ I'm **Kirubakaran S**, an Electronics and Communication Engineering undergraduat
   agent orchestration and production-ready LLM applications.
 </p>
 
+
+
+---
+
+<!-- STEP 12: CERTIFICATIONS & ACHIEVEMENTS -->
+
+<h2 align="center">🏆 Certifications & Achievements</h2>
+
+<table align="center">
+<tr>
+<td width="50%" align="center">
+  <h3>🤖 GenAI Architect Program</h3>
+  <b>SocialEagle.AI</b>
+  <br/>
+  July – August 2026
+  <br/><br/>
+  <sub>Generative AI · LLMs · RAG · Agentic AI · SLMs · Fine-Tuning</sub>
+</td>
+<td width="50%" align="center">
+  <h3>🎨 UI/UX Design Workshop</h3>
+  <b>Adhiyamaan College of Engineering</b>
+  <br/>
+  September 2026
+  <br/><br/>
+  <sub>User Research · Wireframing · Prototyping · Visual Design</sub>
+</td>
+</tr>
+</table>
+
+<h3 align="center">🚀 Hackathons & Competitions</h3>
+
+<table align="center">
+<tr>
+<td align="center">
+  <h3>🏅 Smart India Hackathon 2026</h3>
+  <b>Crop Disease Detection and Prediction</b>
+  <br/>
+  <sub>Finalist Recognition</sub>
+  <br/>
+  AI-powered crop disease detection, prediction and agricultural decision support.
+</td>
+</tr>
+<tr>
+<td align="center">
+  <h3>💡 Smart India Hackathon 2025</h3>
+  <b>Digital Tourism Marketing Platform</b>
+  <br/>
+  <sub>July – August 2025</sub>
+  <br/>
+  Digital tourism visibility, destination discovery and tourism engagement.
+</td>
+</tr>
+</table>
+
+---
+
+<!-- STEP 13: EDUCATION -->
+
+<h2 align="center">🎓 Education</h2>
+
+<table align="center">
+<tr>
+<td align="center">
+  <h3>Bachelor of Engineering (B.E.)</h3>
+  <b>Electronics and Communication Engineering</b>
+  <br/><br/>
+  Adhiyamaan College of Engineering
+  <br/>
+  Hosur, Tamil Nadu, India
+  <br/><br/>
+  <b>2023 – 2027</b>
+</td>
+</tr>
+</table>
+
+---
+
+<!-- STEP 14: PROFESSIONAL FOCUS -->
+
+<h2 align="center">🎯 Professional Focus</h2>
+
+<p align="center">
+  Aspiring <b>Generative AI Engineer</b> focused on engineering
+  intelligent applications and scalable AI-powered systems.
+</p>
+
+<table align="center">
+<tr>
+<td width="50%" align="center">
+  <h3>🧠 AI Engineering</h3>
+  Agentic AI · Multi-Agent Systems · RAG
+</td>
+<td width="50%" align="center">
+  <h3>⚙️ LLM Engineering</h3>
+  SLMs · Fine-Tuning · Model Evaluation
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <h3>🔗 AI Automation</h3>
+  MCP · API Integration · AI Workflows
+</td>
+<td width="50%" align="center">
+  <h3>🚀 AI Applications</h3>
+  End-to-End Development · Deployment
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <i>Building practical, reliable and scalable AI solutions
+  for real-world challenges.</i>
+</p>
+
+---
+
+<!-- STEP 15: CONNECT WITH ME -->
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  <a href="kirubakaran1444@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/kirubakaran1444/)">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="[YOUR_GITHUB_URL](https://github.com/kirubakaran1444)">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="[YOUR_PORTFOLIO_URL](https://karan1444.my.canva.site/personal-portfolio-website)">
+    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  📍 Tamil Nadu, India
+  <br/>
+  💼 Open to Generative AI Engineering Opportunities
+</p>
+
+---
+
+<!-- STEP 16: PROFILE FOOTER -->
+
+<h2 align="center">💡 Engineering Intelligence Into Reality</h2>
+
+<p align="center">
+  <i>
+    Exploring Generative AI, engineering intelligent systems,
+    and transforming innovative ideas into practical applications.
+  </i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+</p>
+
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Karan&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Karan&theme=tokyonight&hide_border=true" height="165"/>
