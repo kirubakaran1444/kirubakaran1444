@@ -24,6 +24,27 @@ I'm **Kirubakaran S**, an Electronics and Communication Engineering undergraduat
 **Currently focused on:** Agentic AI · RAG · AI Automation · LLM Engineering
 
 
+---
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kirubakaran1444/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://karan1444.my.canva.site/personal-portfolio-website">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://github.com/kirubakaran1444">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Open to AI Engineering opportunities, collaboration and innovative projects.</i>
+</p>
+
+
 ## Hi there 👋
 
 <!--
