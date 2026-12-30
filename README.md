@@ -1,181 +1,105 @@
+<div align="center">
 
-<!-- KEEP YOUR EXISTING BANNER ABOVE THIS CONTENT -->
+<img src="./github-banner.png" width="100%" alt="Kirubakaran S, GenAI Engineer">
 
-<h2 align="center">👨‍💻 About Me</h2>
+### GenAI Engineer · Agentic AI · RAG · AI Automation
 
-<p align="center">
-  GenAI Engineer | Agentic AI | AI Automation
-</p>
+I build AI agents, RAG applications and automated workflows with Python.
 
-<p align="center">
-  I'm <b>Kirubakaran S</b>, an Electronics and Communication Engineering undergraduate passionate about engineering intelligent AI applications, multi-agent systems and AI-powered automation.
-</p>
-
-<p align="center">
-  🤖 Exploring Generative AI, Agentic AI and LLM Engineering.<br/>
-  🧠 Building intelligent agents and RAG-based applications.<br/>
-  ⚙️ Engineering multi-agent workflows and AI automation.<br/>
-  🐍 Developing practical AI solutions using Python.<br/>
-  🚀 Focused on real-world projects and continuous engineering growth.
-</p>
-
-<p align="center">
-  <b>Current Focus:</b><br/>
-  Agentic AI • RAG • LLM Engineering • AI Automation
-</p>
-
----
-
-<h2 align="center">🌐 Connect With Me</h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kirubakaran1444/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://karan1444.my.canva.site/personal-portfolio-website">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/kirubakaran1444">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<h2 align="center">⚡ Technical Stack</h2>
-
-<table align="center">
-<tr>
-<td align="center" width="33%">
-  <h3>🤖 AI & GenAI</h3>
-  <img src="https://skillicons.dev/icons?i=python"/>
-  <br/>
-  LLMs • RAG • Agents
-</td>
-<td align="center" width="33%">
-  <h3>🔗 Frameworks</h3>
-  LangChain • CrewAI
-  <br/>
-  AutoGen • Hugging Face
-</td>
-<td align="center" width="33%">
-  <h3>⚡ Automation</h3>
-  n8n • AI Workflows
-  <br/>
-  Agentic Automation
-</td>
-</tr>
-
-<tr>
-<td align="center">
-  <h3>💻 Development</h3>
-  Python • FastAPI
-  <br/>
-  REST APIs • Git
-</td>
-<td align="center">
-  <h3>🛠️ Tools</h3>
-  VS Code • GitHub
-  <br/>
-  Ollama • Streamlit
-</td>
-<td align="center">
-  <h3>🗄️ Data & Retrieval</h3>
-  Vector Databases
-  <br/>
-  Embeddings • SQL
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table align="center">
-<tr>
-<td width="50%">
-<h3 align="center">📊 AI Investment Research Platform</h3>
-<p align="center">
-  Evidence-grounded AI research with document ingestion, semantic retrieval and LLM-powered synthesis.
-</p>
-<p align="center">
-  <b>Python • FastAPI • Ollama • ChromaDB • RAG</b>
-</p>
-<p align="center">
-  <a href="https://github.com/kirubakaran1444/AI-Investment-Research-Platform">
-    <img src="https://img.shields.io/badge/View%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-</td>
-
-<td width="50%">
-<h3 align="center">🏢 Enterprise KYC Multi-Agent System</h3>
-<p align="center">
-  Multi-agent architecture for enterprise KYC and due-diligence workflows.
-</p>
-<p align="center">
-  <b>Python • Agentic AI • Multi-Agent Systems</b>
-</p>
-<p align="center">
-  <a href="https://github.com/kirubakaran1444/enterprise-kyc-multi-agent-system">
-    <img src="https://img.shields.io/badge/View%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center">
-<h3>🧩 Enterprise CRM Data Quality AI Office</h3>
 <p>
-  AI-powered CRM data quality and revenue operations automation.
+  <a href="https://www.linkedin.com/in/kirubakaran1444/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://karan1444.my.canva.site/personal-portfolio-website"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:kirubakaran1444@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
-<p>
-  <b>Python • AI Automation • Data Quality</b>
-</p>
-<a href="https://github.com/kirubakaran1444/enterprise-crm-data-quality-ai-office">
-  <img src="https://img.shields.io/badge/View%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</td>
-</tr>
-</table>
+
+**Open to Generative AI Engineering opportunities**
+
+</div>
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
+## 👨‍💻 About Me
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kirubakaran1444&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirubakaran1444&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+I'm **Kirubakaran S**, a final-year Electronics and Communication Engineering student with hands-on AI engineering internship experience.
 
----
+## 💼 Experience
 
-<h2 align="center">📈 Contribution Activity</h2>
+**AI Engineer Intern · NATTLABS, Bengaluru** (Jun 2026 – Sep 2026)
 
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=kirubakaran1444&theme=tokyo-night&hide_border=true&area=true"/>
-</p>
+Delivered four SaarthiX AI solutions using LangChain, RAG, CrewAI, AutoGen and n8n:
 
----
+- Career guidance chatbot
+- Agentic AI career planner
+- AI resume assistant
+- Recruitment automation system
 
-<h2 align="center">🏆 GitHub Trophies</h2>
+## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kirubakaran1444&theme=algolia&no-frame=true&row=1&column=5"/>
-</p>
+### 🧠 Second Brain AI: Research Synthesis Assistant
+Turns scattered financial reports into clear, cited facts that users can check.<br>
+**Stack:** LangChain · ChromaDB · BM25 · Ollama · FastAPI · Obsidian
 
----
+### ⚙️ CRM Intelligence and Automation Engine
+Fixes duplicate, outdated and wrongly assigned sales records, with human-controlled undo.<br>
+**Stack:** FastAPI · Hermes Agents · MCP · n8n
 
-<p align="center">
-  <b>Build • Automate • Innovate</b>
-  <br/>
-  Engineering intelligent solutions, one project at a time.
-</p>
+### 🏦 KYC Intelligence and Due-Diligence Engine
+Multi-agent system for onboarding checks, name screening and risk review, with human approval.<br>
+**Stack:** FastAPI · CrewAI · Hermes Agents · MCP · RAG · Streamlit
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kirubakaran1444&label=Profile%20Views&color=8B5CF6&style=flat"/>
-</p>
+## 🛠️ Technical Skills
+
+**Languages and APIs**<br>
+<img src="https://img.shields.io/badge/Python-5B21B6?style=flat-square" alt="Python">
+<img src="https://img.shields.io/badge/REST_APIs-5B21B6?style=flat-square" alt="REST APIs">
+<img src="https://img.shields.io/badge/Git-5B21B6?style=flat-square" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-5B21B6?style=flat-square" alt="GitHub">
+
+**LLM and RAG**<br>
+<img src="https://img.shields.io/badge/LLMs-5B21B6?style=flat-square" alt="LLMs">
+<img src="https://img.shields.io/badge/Prompt_Engineering-5B21B6?style=flat-square" alt="Prompt Engineering">
+<img src="https://img.shields.io/badge/RAG-5B21B6?style=flat-square" alt="RAG">
+<img src="https://img.shields.io/badge/Embeddings-5B21B6?style=flat-square" alt="Embeddings">
+<img src="https://img.shields.io/badge/Knowledge_Graphs-5B21B6?style=flat-square" alt="Knowledge Graphs">
+<img src="https://img.shields.io/badge/Fine--Tuning-5B21B6?style=flat-square" alt="Fine-Tuning">
+<img src="https://img.shields.io/badge/LangChain-5B21B6?style=flat-square" alt="LangChain">
+<img src="https://img.shields.io/badge/LangSmith-5B21B6?style=flat-square" alt="LangSmith">
+<img src="https://img.shields.io/badge/ChromaDB-5B21B6?style=flat-square" alt="ChromaDB">
+<img src="https://img.shields.io/badge/Ollama-5B21B6?style=flat-square" alt="Ollama">
+
+**AI Agents**<br>
+<img src="https://img.shields.io/badge/CrewAI-5B21B6?style=flat-square" alt="CrewAI">
+<img src="https://img.shields.io/badge/AutoGen-5B21B6?style=flat-square" alt="AutoGen">
+<img src="https://img.shields.io/badge/Multi--Agent_Systems-5B21B6?style=flat-square" alt="Multi-Agent Systems">
+<img src="https://img.shields.io/badge/MCP-5B21B6?style=flat-square" alt="MCP">
+<img src="https://img.shields.io/badge/Tool_Calling-5B21B6?style=flat-square" alt="Tool Calling">
+<img src="https://img.shields.io/badge/Agent_Memory-5B21B6?style=flat-square" alt="Agent Memory">
+<img src="https://img.shields.io/badge/Human--in--the--Loop-5B21B6?style=flat-square" alt="Human-in-the-Loop">
+
+**Automation**<br>
+<img src="https://img.shields.io/badge/n8n-5B21B6?style=flat-square" alt="n8n">
+<img src="https://img.shields.io/badge/API_Integration-5B21B6?style=flat-square" alt="API Integration">
+<img src="https://img.shields.io/badge/RPA-5B21B6?style=flat-square" alt="RPA">
+<img src="https://img.shields.io/badge/Playwright-5B21B6?style=flat-square" alt="Playwright">
+<img src="https://img.shields.io/badge/PyAutoGUI-5B21B6?style=flat-square" alt="PyAutoGUI">
+
+**Apps and Tools**<br>
+<img src="https://img.shields.io/badge/FastAPI-5B21B6?style=flat-square" alt="FastAPI">
+<img src="https://img.shields.io/badge/Streamlit-5B21B6?style=flat-square" alt="Streamlit">
+<img src="https://img.shields.io/badge/Docker-5B21B6?style=flat-square" alt="Docker">
+<img src="https://img.shields.io/badge/Postman-5B21B6?style=flat-square" alt="Postman">
+<img src="https://img.shields.io/badge/VS_Code-5B21B6?style=flat-square" alt="VS Code">
+<img src="https://img.shields.io/badge/OpenCode-5B21B6?style=flat-square" alt="OpenCode">
+<img src="https://img.shields.io/badge/Obsidian-5B21B6?style=flat-square" alt="Obsidian">
+
+## 🏆 Achievements and Learning
+
+- **Smart India Hackathon 2026, Finalist:** Crop Disease Detection and Prediction
+- **Smart India Hackathon 2025:** Digital Tourism Marketing Platform
+- **GenAI Architect Program:** SocialEagle.AI (Jul – Aug 2026)
+- **UI/UX Design Workshop:** Adhiyamaan College of Engineering (Sep 2026)
+
+## 🎓 Education
+
+**B.E. Electronics and Communication Engineering** (2023 – 2027)<br>
+Adhiyamaan College of Engineering, Hosur, Tamil Nadu
