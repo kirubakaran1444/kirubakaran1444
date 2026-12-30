@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="./github-banner.png"
+       width="100%"
+       alt="Kirubakaran S - GenAI Engineer"/>
+</div>
 ## Hi there 👋
 
 <!--
