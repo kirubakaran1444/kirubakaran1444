@@ -61,21 +61,38 @@ I'm **Kirubakaran S**, an Electronics and Communication Engineering undergraduat
 
 <h3>💻 Programming Languages</h3>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp"/>
-</p>
 
-<h3>⚙️ Automation & Application Development</h3>
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=n8n,docker,git,github,vscode"/>
-</p>
+<h2 align="center">⚡ Technical Arsenal</h2>
 
-<h3>🗄️ Development Tools</h3>
+### 💻 Programming & Development
+`Python` `Git` `GitHub` `REST APIs` `FastAPI` `Streamlit`
 
-<p>
-<img src="https://skillicons.dev/icons?i=linux,postman"/>
-</p>
+### 🧠 Generative AI & LLMs
+`Large Language Models (LLMs)` `Prompt Engineering` `Open-Source & Closed-Source LLMs` `Hugging Face` `Ollama`
+
+### 🔗 LLM Application Development
+`LangChain` `RAG` `Embeddings` `Vector Databases` `Knowledge Graphs` `LangSmith`
+
+### 🤖 AI Agent Engineering
+`CrewAI` `AutoGen` `Multi-Agent Systems` `Agentic AI` `MCP` `Tool Calling` `Agent Memory` `Human-in-the-Loop`
+
+### ⚙️ AI Automation
+`n8n` `API Integration` `Webhooks` `ETL Pipelines` `Playwright` `PyAutoGUI` `Web Scraping` `RPA`
+
+### 🧬 Model Customisation
+`Fine-Tuning` `SFT` `LoRA` `QLoRA` `Knowledge Distillation` `Small Language Models (SLMs)`
+
+### 🚀 AI Model Deployment
+`FastAPI` `Docker` `Model Inference` `API-Based Model Serving`
+
+### 🛠️ AI Development Tools
+`VS Code` `Claude Code` `Postman` `GitHub Desktop`
+
+### 📚 Additional Technical Knowledge
+`AI Governance Fundamentals` `Reverse Engineering` `Open-Source Technologies` `Personal Knowledge Management (PKM)`
+
 
 
 ## Hi there 👋
