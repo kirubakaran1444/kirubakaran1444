@@ -62,37 +62,90 @@ I'm **Kirubakaran S**, an Electronics and Communication Engineering undergraduat
 <h3>💻 Programming Languages</h3>
 
 
+
 ---
 
-<h2 align="center">⚡ Technical Arsenal</h2>
+<h2 align="center">⚡ TECHNICAL ARSENAL</h2>
 
-### 💻 Programming & Development
-`Python` `Git` `GitHub` `REST APIs` `FastAPI` `Streamlit`
+<h3 align="center">💻 Programming & Development</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,git,github,fastapi&perline=6"/>
+<img src="https://img.shields.io/badge/REST_APIs-222222?style=for-the-badge&logo=postman&logoColor=orange"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
 
-### 🧠 Generative AI & LLMs
-`Large Language Models (LLMs)` `Prompt Engineering` `Open-Source & Closed-Source LLMs` `Hugging Face` `Ollama`
+<h3 align="center">🧠 Generative AI & LLMs</h3>
+<p align="center">
+<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-7B2CBF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama&logoColor=black"/>
+</p>
 
-### 🔗 LLM Application Development
-`LangChain` `RAG` `Embeddings` `Vector Databases` `Knowledge Graphs` `LangSmith`
+<h3 align="center">🔗 LLM Application Development</h3>
+<p align="center">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-6A0DAD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Embeddings-483D8B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Vector_Databases-303030?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Knowledge_Graphs-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangSmith-222222?style=for-the-badge"/>
+</p>
 
-### 🤖 AI Agent Engineering
-`CrewAI` `AutoGen` `Multi-Agent Systems` `Agentic AI` `MCP` `Tool Calling` `Agent Memory` `Human-in-the-Loop`
+<h3 align="center">🤖 AI Agent Engineering</h3>
+<p align="center">
+<img src="https://img.shields.io/badge/CrewAI-5A189A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multi--Agent_Systems-6C3483?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic_AI-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-303030?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Tool_Calling-483D8B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agent_Memory-512DA8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Human_in_the_Loop-303030?style=for-the-badge"/>
+</p>
 
-### ⚙️ AI Automation
-`n8n` `API Integration` `Webhooks` `ETL Pipelines` `Playwright` `PyAutoGUI` `Web Scraping` `RPA`
+<h3 align="center">⚙️ AI Automation</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=n8n,playwright&perline=4"/>
+<img src="https://img.shields.io/badge/API_Integration-222222?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Webhooks-6A0DAD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ETL_Pipelines-483D8B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PyAutoGUI-303030?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Web_Scraping-512DA8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RPA-6C3483?style=for-the-badge"/>
+</p>
 
-### 🧬 Model Customisation
-`Fine-Tuning` `SFT` `LoRA` `QLoRA` `Knowledge Distillation` `Small Language Models (SLMs)`
+<h3 align="center">🧬 Model Customisation</h3>
+<p align="center">
+<img src="https://img.shields.io/badge/Fine--Tuning-512DA8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SFT-483D8B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LoRA-6A0DAD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/QLoRA-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Knowledge_Distillation-303030?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SLMs-512DA8?style=for-the-badge"/>
+</p>
 
-### 🚀 AI Model Deployment
-`FastAPI` `Docker` `Model Inference` `API-Based Model Serving`
+<h3 align="center">🚀 AI Model Deployment</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=fastapi,docker&perline=4"/>
+<img src="https://img.shields.io/badge/Model_Inference-483D8B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API_Model_Serving-6A0DAD?style=for-the-badge"/>
+</p>
 
-### 🛠️ AI Development Tools
-`VS Code` `Claude Code` `Postman` `GitHub Desktop`
+<h3 align="center">🛠️ AI Development Tools</h3>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=vscode,postman,github&perline=4"/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GitHub_Desktop-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
-### 📚 Additional Technical Knowledge
-`AI Governance Fundamentals` `Reverse Engineering` `Open-Source Technologies` `Personal Knowledge Management (PKM)`
-
+<h3 align="center">📚 Additional Technical Knowledge</h3>
+<p align="center">
+<img src="https://img.shields.io/badge/AI_Governance-303030?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Reverse_Engineering-512DA8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open_Source-3DA639?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PKM-6A0DAD?style=for-the-badge"/>
+</p>
 
 
 ## Hi there 👋
