@@ -173,3 +173,26 @@ I'm **Kirubakaran S**, an Electronics and Communication Engineering undergraduat
 </td>
 </tr>
 </table>
+
+---
+
+<h2 align="center">🚀 Featured AI Projects</h2>
+
+<table align="center">
+<tr>
+<td width="50%" align="center">
+  <h3>🧠 AI Investment Research Assistant</h3>
+  Evidence-Grounded Research · RAG · LLMs · ChromaDB
+</td>
+<td width="50%" align="center">
+  <h3>🏦 Enterprise KYC Due-Diligence Multi-Agent System</h3>
+  Multi-Agent AI · Document Intelligence · Risk Analysis
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+  <h3>⚙️ CRM Data Quality & Revenue Operations Automation</h3>
+  AI Automation · API Integration · Data Quality · Workflow Orchestration
+</td>
+</tr>
+</table>
