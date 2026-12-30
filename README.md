@@ -45,6 +45,39 @@ I'm **Kirubakaran S**, an Electronics and Communication Engineering undergraduat
 </p>
 
 
+---
+
+<h2 align="center">⚡ Technical Arsenal</h2>
+
+<h3>🤖 Generative AI & Agentic AI</h3>
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/CrewAI-6C3483?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-7D3C98?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Applications-512DA8?style=for-the-badge"/>
+</p>
+
+<h3>💻 Programming Languages</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp"/>
+</p>
+
+<h3>⚙️ Automation & Application Development</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=n8n,docker,git,github,vscode"/>
+</p>
+
+<h3>🗄️ Development Tools</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,postman"/>
+</p>
+
+
 ## Hi there 👋
 
 <!--
