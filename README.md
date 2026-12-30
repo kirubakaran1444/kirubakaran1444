@@ -200,6 +200,23 @@ I'm **Kirubakaran S**, an Electronics and Communication Engineering undergraduat
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
+---
+
+<h2 align="center">🌱 Currently Learning & Exploring</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Small%20Language%20Models-SLMs-blueviolet?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Model%20Fine--Tuning-Advanced-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-green?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI%20Agent%20Architecture-Advanced-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LLM%20Evaluation-Research-red?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  Exploring efficient AI systems, lightweight model deployment,
+  agent orchestration and production-ready LLM applications.
+</p>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Karan&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Karan&theme=tokyonight&hide_border=true" height="165"/>
